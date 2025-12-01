@@ -1,2 +1,2 @@
 # odin-recipes
-HTML Foundation
+Building a website consisting of recipes by applying the HTML Foundation I've learned.
