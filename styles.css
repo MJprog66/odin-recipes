@@ -1,16 +1,24 @@
 body {
-    background-color: #c08fff;
+    background-color: #E5B8F4;
+    border: 10px;
+    margin: 20px;
+    padding: 10px;
+    box-sizing: content-box;
+    font-family: 'Times New Roman', 'Georgia', Times, serif;
 }
 
 h1 {
-    color: #39006a;
+    color: #2D033B;
+    text-align: center;
 }
 
 h3 {
-    color: #6a0091;
+    color: #2D033B;
 }
 
-li {
-    color: #9a00b8;
-    padding: 12px;
+#hlist {
+    color: #810CA8;
+    border: 2px solid #810CA8;
+    margin: 8px;
+    padding: 8px;
 }
