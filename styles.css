@@ -22,3 +22,23 @@ h3 {
     margin: 8px;
     padding: 8px;
 }
+
+#img {
+    display: block;
+    border: #2D033B solid 2px;
+    max-width: fit-content;
+    margin: auto;
+    padding: 3px;
+}
+
+#desc {
+    display: grid;
+    place-items: center;
+    border: 2px solid #810CA8;
+    margin: 10px auto auto auto;
+    max-width: max-content;
+    padding: 2px;
+    padding-left: 130px;
+    padding-right: 130px;
+    text-align: center;
+}
